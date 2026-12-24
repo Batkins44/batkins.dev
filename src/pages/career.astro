@@ -1,0 +1,292 @@
+---
+import BaseLayout from '../layouts/BaseLayout.astro';
+
+const skills = [
+  { category: 'Infrastructure', items: ['Active Directory / Entra', 'Microsoft 365 / Azure', 'Linux', 'Networking'] },
+  { category: 'Operations', items: ['User Lifecycle Management', 'IT Asset Management', 'Ticketing Systems (FreshService)', 'IT Compliance & Auditing'] },
+  { category: 'Technical', items: ['PowerShell / Automation', 'Hardware Deployment & Imaging', 'Email Security & Compliance', 'Technical Documentation'] },
+  { category: 'Other', items: ['Front-End Web Development', 'Applied AI for IT Ops', 'SOC 2 Audit Coordination', 'Cross-functional Communication'] },
+];
+---
+
+<BaseLayout
+  title="Career"
+  description="Ben Atkins, network engineer with 6+ years in enterprise IT."
+  orbColor="rgba(59, 130, 246, 0.15)"
+>
+  <header class="mb-12">
+    <h1
+      class="text-4xl font-bold mb-3"
+      style="font-family: var(--font-display); color: var(--color-heading);"
+    >
+      Career
+    </h1>
+    <p style="color: var(--color-muted);">
+      6+ years in enterprise IT across healthcare, financial services, and managed services.
+    </p>
+  </header>
+
+  <div class="flex flex-col gap-10" style="color: var(--color-body);">
+
+    <!-- Overview -->
+    <section>
+      <p class="text-lg leading-relaxed mb-4">
+        I'm a network engineer at LBMC Technology Solutions, looking after networks and IT
+        for small-business clients. Before that, six years of IT support and systems administration
+        across healthcare and financial services, from a 40,000-employee medical center to a
+        multi-site accounting firm.
+        I've owned onboarding systems, led migrations, built automations, and kept things
+        running through SOC 2 audits and team downsizing.
+      </p>
+      <p class="leading-relaxed" style="color: var(--color-muted);">
+        I also build things. A front-end background and a growing DevOps skillset mean I
+        don't just fix problems — I eliminate them.
+      </p>
+    </section>
+
+    <!-- Experience -->
+    <section>
+      <h2
+        class="text-xs font-medium uppercase tracking-widest mb-6"
+        style="color: var(--color-muted);"
+      >
+        Experience
+      </h2>
+
+      <div class="flex flex-col gap-6">
+
+        <!-- LBMC Technology Solutions -->
+        <div class="border border-[#2a2a2a] rounded-lg p-6 bg-[#1a1a1a]">
+          <div class="flex items-start justify-between flex-wrap gap-2 mb-4">
+            <div>
+              <h3
+                class="text-lg font-semibold"
+                style="font-family: var(--font-display); color: var(--color-heading);"
+              >
+                IT Solutions Engineer I
+              </h3>
+              <p class="text-sm" style="color: var(--color-accent-light);">LBMC Technology Solutions</p>
+            </div>
+            <span
+              class="text-xs font-medium px-2.5 py-1 rounded-full bg-[#2a2a2a] whitespace-nowrap"
+              style="color: var(--color-muted);"
+            >
+              2026 – Present
+            </span>
+          </div>
+          <ul class="flex flex-col gap-3 text-sm">
+            <li class="leading-relaxed pl-4 border-l-2 border-[#2a2a2a]">
+              <strong style="color: var(--color-heading);">Support several small-business clients</strong> at a managed
+              service provider, both on site and remotely.
+            </li>
+            <li class="leading-relaxed pl-4 border-l-2 border-[#2a2a2a]">
+              <strong style="color: var(--color-heading);">Hands-on networking</strong> with firewalls, switches,
+              wireless, and VLANs, alongside Microsoft 365 and Active Directory.
+            </li>
+            <li class="leading-relaxed pl-4 border-l-2 border-[#2a2a2a]">
+              <strong style="color: var(--color-heading);">PowerShell and AI automation</strong> to cut down on
+              repetitive work.
+            </li>
+          </ul>
+        </div>
+
+        <!-- LBMC -->
+        <div class="border border-[#2a2a2a] rounded-lg p-6 bg-[#1a1a1a]">
+          <div class="flex items-start justify-between flex-wrap gap-2 mb-4">
+            <div>
+              <h3
+                class="text-lg font-semibold"
+                style="font-family: var(--font-display); color: var(--color-heading);"
+              >
+                Service Desk Specialist → Senior Specialist
+              </h3>
+              <p class="text-sm" style="color: var(--color-accent-light);">LBMC</p>
+            </div>
+            <span
+              class="text-xs font-medium px-2.5 py-1 rounded-full bg-[#2a2a2a] whitespace-nowrap"
+              style="color: var(--color-muted);"
+            >
+              2021 – 2025
+            </span>
+          </div>
+          <ul class="flex flex-col gap-3 text-sm">
+            <li class="leading-relaxed pl-4 border-l-2 border-[#2a2a2a]">
+              <strong style="color: var(--color-heading);">Promoted to Senior Specialist</strong> — led ticket delegation and coached
+              team members through escalations while closing 10–30 tickets per day.
+              Maintained sub-one-hour response SLA across all support channels.
+            </li>
+            <li class="leading-relaxed pl-4 border-l-2 border-[#2a2a2a]">
+              <strong style="color: var(--color-heading);">Solely owned IT onboarding for ~900 users</strong> across multiple LLCs —
+              received all new hire data directly from HR, provisioned AD accounts and security
+              groups by department, imaged and configured laptops, and coordinated handoffs
+              to team members. Ran this process for multiple years.
+            </li>
+            <li class="leading-relaxed pl-4 border-l-2 border-[#2a2a2a]">
+              <strong style="color: var(--color-heading);">Built PowerShell automations</strong> for folder creation and renaming workflows
+              that eliminated repetitive manual work — same scripts were later leveraged for
+              SOC 2 audit evidence collection.
+            </li>
+            <li class="leading-relaxed pl-4 border-l-2 border-[#2a2a2a]">
+              <strong style="color: var(--color-heading);">Led SOC 2 audit coordination</strong> — collected and organized all audit evidence,
+              documented offboarding controls (AD revocation, license reclamation, badge
+              deactivation), and delivered everything to external auditors on time. Built
+              the documentation framework that made future audits repeatable.
+            </li>
+            <li class="leading-relaxed pl-4 border-l-2 border-[#2a2a2a]">
+              <strong style="color: var(--color-heading);">Led username migration</strong> — transitioned the entire org from legacy
+              numeric usernames to standardized first.last format.
+            </li>
+            <li class="leading-relaxed pl-4 border-l-2 border-[#2a2a2a]">
+              <strong style="color: var(--color-heading);">Built and delivered IT orientation for overseas contractors</strong> —
+              created structured onboarding covering environment architecture, security
+              protocols, and auth procedures via live video sessions.
+            </li>
+            <li class="leading-relaxed pl-4 border-l-2 border-[#2a2a2a]">
+              <strong style="color: var(--color-heading);">Tier 1/2 support across 6 offices</strong> (Brentwood, Chattanooga, Knoxville,
+              Charlotte, Louisville, and international) — Windows, M365, accounting software,
+              access management, networking, hardware, and AV. Maintained quality as the team
+              shrank from 6 to 3.
+            </li>
+          </ul>
+        </div>
+
+        <!-- VUMC -->
+        <div class="border border-[#2a2a2a] rounded-lg p-6 bg-[#1a1a1a]">
+          <div class="flex items-start justify-between flex-wrap gap-2 mb-4">
+            <div>
+              <h3
+                class="text-lg font-semibold"
+                style="font-family: var(--font-display); color: var(--color-heading);"
+              >
+                Field Project Technician
+              </h3>
+              <p class="text-sm" style="color: var(--color-accent-light);">Vanderbilt University Medical Center</p>
+            </div>
+            <span
+              class="text-xs font-medium px-2.5 py-1 rounded-full bg-[#2a2a2a] whitespace-nowrap"
+              style="color: var(--color-muted);"
+            >
+              2018 – 2020
+            </span>
+          </div>
+          <ul class="flex flex-col gap-3 text-sm">
+            <li class="leading-relaxed pl-4 border-l-2 border-[#2a2a2a]">
+              <strong style="color: var(--color-heading);">Hired for the Office 365 migration</strong> as part of a 20-person team —
+              consulted 10–15 users per day across the org, resetting Outlook profiles,
+              troubleshooting post-migration issues, and handling whatever else came up.
+            </li>
+            <li class="leading-relaxed pl-4 border-l-2 border-[#2a2a2a]">
+              <strong style="color: var(--color-heading);">Field support across 40–50 facilities</strong> throughout Middle Tennessee —
+              traveled up to two hours out for on-site work at clinics and administrative offices.
+            </li>
+            <li class="leading-relaxed pl-4 border-l-2 border-[#2a2a2a]">
+              <strong style="color: var(--color-heading);">Led overnight clinical workstation refresh</strong> — replaced laptops at clinical
+              workstations across facilities, deploying pre-imaged devices and verifying
+              AD integration, asset tracking (Pegasus, Tolero), and KACE compliance.
+            </li>
+          </ul>
+        </div>
+
+      </div>
+    </section>
+
+    <!-- Skills -->
+    <section>
+      <h2
+        class="text-xs font-medium uppercase tracking-widest mb-6"
+        style="color: var(--color-muted);"
+      >
+        Skills
+      </h2>
+      <div class="grid grid-cols-1 sm:grid-cols-2 gap-4">
+        {skills.map(group => (
+          <div class="border border-[#2a2a2a] rounded-lg p-5 bg-[#1a1a1a]">
+            <h3
+              class="text-xs font-medium uppercase tracking-widest mb-3"
+              style="color: var(--color-accent-light); font-family: var(--font-display);"
+            >
+              {group.category}
+            </h3>
+            <div class="flex flex-wrap gap-2">
+              {group.items.map(skill => (
+                <span class="text-xs px-2.5 py-1 rounded-full bg-[#2a2a2a] text-[#d1d5db] font-medium">
+                  {skill}
+                </span>
+              ))}
+            </div>
+          </div>
+        ))}
+      </div>
+    </section>
+
+    <!-- Education -->
+    <section>
+      <h2
+        class="text-xs font-medium uppercase tracking-widest mb-6"
+        style="color: var(--color-muted);"
+      >
+        Education
+      </h2>
+      <div class="flex flex-col gap-4">
+
+        <div class="border border-[#2a2a2a] rounded-lg p-5 bg-[#1a1a1a]">
+          <div class="flex items-start justify-between flex-wrap gap-2">
+            <div>
+              <h3
+                class="text-base font-semibold"
+                style="font-family: var(--font-display); color: var(--color-heading);"
+              >
+                Nashville Software School
+              </h3>
+              <p class="text-sm" style="color: var(--color-accent-light);">Front-End Web Development</p>
+            </div>
+            <span
+              class="text-xs font-medium px-2.5 py-1 rounded-full bg-[#2a2a2a] whitespace-nowrap"
+              style="color: var(--color-muted);"
+            >
+              2018
+            </span>
+          </div>
+          <p class="text-sm mt-2" style="color: var(--color-muted);">
+            Intensive full-time program — HTML, CSS, JavaScript, React, jQuery.
+            First cohort for the UI/UX emphasis.
+          </p>
+        </div>
+
+        <div class="border border-[#2a2a2a] rounded-lg p-5 bg-[#1a1a1a]">
+          <div class="flex items-start justify-between flex-wrap gap-2">
+            <div>
+              <h3
+                class="text-base font-semibold"
+                style="font-family: var(--font-display); color: var(--color-heading);"
+              >
+                University of Tennessee
+              </h3>
+              <p class="text-sm" style="color: var(--color-accent-light);">B.A. Psychology · Minor in Business Administration</p>
+            </div>
+            <span
+              class="text-xs font-medium px-2.5 py-1 rounded-full bg-[#2a2a2a] whitespace-nowrap"
+              style="color: var(--color-muted);"
+            >
+              2013
+            </span>
+          </div>
+        </div>
+
+      </div>
+    </section>
+
+    <!-- LinkedIn -->
+    <section class="pt-2">
+      <a
+        href="https://www.linkedin.com/in/batkins44"
+        target="_blank"
+        rel="noopener noreferrer"
+        class="inline-flex items-center gap-2 px-5 py-3 rounded-lg text-sm font-medium text-white transition-colors duration-200 bg-[#2563eb] hover:bg-[#1d4ed8]"
+      >
+        More on LinkedIn
+      </a>
+    </section>
+
+  </div>
+</BaseLayout>
